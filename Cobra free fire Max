@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cobra Free Fire Zone</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #ff3b3b, #ff9900);
+      text-align: center;
+      padding: 25px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #fff;
+    }
+    header p {
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+    nav {
+      background: #1a1a1a;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 12px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ff3b3b;
+    }
+    section {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff3b3b;
+      border-bottom: 2px solid #ff3b3b;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      background: #1f1f1f;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cobra Free Fire Zone</h1>
+    <p>By Cobra Zero</p>
+  </header>
+
+  <nav>
+    <a href="#redeem">Redeem Codes</a>
+    <a href="#tips">Pro Tips</a>
+    <a href="#news">Latest News</a>
+  </nav>
+
+  <section id="redeem">
+    <h2>Today's Redeem Codes (India Server)</h2>
+    <ul>
+      <li>FFIND12345 – Weapon Loot Crate</li>
+      <li>FFIND67890 – Diamond Voucher</li>
+      <li>FFINDABCDE – New Outfit Bundle</li>
+    </ul>
+  </section>
+
+  <section id="tips">
+    <h2>Pro Tips & Tricks</h2>
+    <ul>
+      <li>Use headphones to hear enemy footsteps early.</li>
+      <li>Always keep one long-range and one short-range weapon.</li>
+      <li>Keep moving — never stand still while shooting.</li>
+    </ul>
+  </section>
+
+  <section id="news">
+    <h2>Latest Free Fire Updates</h2>
+    <ul>
+      <li>New Cobra Bundle arriving this week!</li>
+      <li>Double XP weekend from Nov 25–27.</li>
+      <li>OB update adds new map and features.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Cobra Zero | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
